@@ -1,0 +1,55 @@
+body{
+    background-color: gray;
+}
+.judul{
+
+    background-color: black;
+    color: gold;
+    text-shadow: 0 0 20px gold;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: -5px 5px 0 gold;
+
+}
+
+.card-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    min-height: 320px;
+    max-height: 400px;
+    text-align: center;
+    margin: 5px;
+    background-color: black;
+    box-shadow: 0 0px 10px gold;
+    border-radius: 20px;
+    transition: 0.3s;
+    padding: 15px;
+    align-items: center;
+    cursor: pointer;
+    justify-content: space-between;
+} .card h2,p{
+    color: gold;
+    text-align: center;
+    text-shadow: 0 0 10px gold;
+}.card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px white;
+    transition: 0.3s;
+} .card img{
+    margin: 0 0px;
+    width: 120px;
+    height: 150px;
+    min-height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    
+}
